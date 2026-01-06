@@ -1,0 +1,1359 @@
+2025-08-23 13:54:20 - Data: Array
+(
+    [start_datetime] => 2025-08-23 11:53
+    [plate] => ABCD-23
+    [problem] => asdasdasdas
+    [status] => Ongoing
+    [allotted_days] => 1
+    [planned_finish_date] => 2025-08-24
+    [actual_finish_date] => 2025-08-25
+    [ops_section] => dsa
+    [purchasing_section] => dsa
+    [remarks] => asd
+    [last_updated_by] => admin
+)
+
+2025-08-23 13:55:57 - Data: Array
+(
+    [start_datetime] => 2025-08-23 11:55
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Ongoing
+    [allotted_days] => 1
+    [planned_finish_date] => 2025-08-15
+    [actual_finish_date] => 2025-08-26
+    [ops_section] => dsa
+    [purchasing_section] => asd
+    [remarks] => dsa
+    [last_updated_by] => admin
+)
+
+2025-08-23 14:12:18 - Data: Array
+(
+    [start_datetime] => 2025-08-23 12:11
+    [plate] => ABCD-2322
+    [problem] => natatae ako
+    [status] => Ongoing
+    [allotted_days] => 5
+    [planned_finish_date] => 2025-08-02
+    [actual_finish_date] => 2025-08-03
+    [ops_section] => left
+    [purchasing_section] => right
+    [remarks] => must be done
+    [last_updated_by] => admin
+)
+
+2025-08-23 14:29:02 - Data: Array
+(
+    [start_datetime] => 2025-08-22 04:28
+    [plate] => ABCD-2322s
+    [problem] => dsaasd
+    [status] => Ongoing
+    [allotted_days] => 1
+    [planned_finish_date] => 2025-08-01
+    [actual_finish_date] => 2025-08-02
+    [ops_section] => dsa
+    [purchasing_section] => asd
+    [remarks] => dsa
+    [last_updated_by] => admin
+)
+
+2025-08-23 14:30:35 - Data: Array
+(
+    [start_datetime] => 2025-08-25 00:32
+    [plate] => ABCD-2322ey
+    [problem] => dsaasd
+    [status] => Ongoing
+    [allotted_days] => 1
+    [planned_finish_date] => 2025-08-09
+    [actual_finish_date] => 2025-08-30
+    [ops_section] => dsa
+    [purchasing_section] => asd
+    [remarks] => ey
+    [last_updated_by] => admin
+)
+
+2025-08-23 14:32:37 - Data: Array
+(
+    [start_datetime] => 2025-08-23 12:32
+    [plate] => ABCD-23
+    [problem] => contractor
+    [status] => Ongoing
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-16
+    [actual_finish_date] => 2025-08-21
+    [ops_section] => left
+    [purchasing_section] => right
+    [remarks] => must be done
+    [last_updated_by] => contractor
+)
+
+2025-08-23 14:32:37 - Data: Array
+(
+    [start_datetime] => 2025-08-23 12:32
+    [plate] => ABCD-23
+    [problem] => contractor
+    [status] => Ongoing
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-16
+    [actual_finish_date] => 2025-08-21
+    [ops_section] => left
+    [purchasing_section] => right
+    [remarks] => must be done
+    [last_updated_by] => contractor
+)
+
+2025-08-23 14:46:13 - Data: Array
+(
+    [start_datetime] => 2025-08-23 12:45
+    [plate] => dsa
+    [problem] => asd
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-16
+    [actual_finish_date] => 2025-08-20
+    [ops_section] => dsa
+    [purchasing_section] => right
+    [remarks] => asd
+    [last_updated_by] => contractor
+)
+
+2025-08-23 15:03:08 - Data: Array
+(
+    [start_datetime] => 2025-08-23 13:02
+    [plate] => ey123
+    [problem] => 321
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-25
+    [actual_finish_date] => 2025-08-26
+    [ops_section] => left
+    [purchasing_section] => right
+    [remarks] => eyyyyyyyyyy
+    [last_updated_by] => contractor
+)
+
+2025-08-23 15:08:16 - Data: Array
+(
+    [start_datetime] => 2025-08-23 13:07
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Ongoing
+    [allotted_days] => 1
+    [planned_finish_date] => 2025-08-24
+    [actual_finish_date] => 2025-08-25
+    [ops_section] => left
+    [purchasing_section] => right
+    [remarks] => dsa
+    [last_updated_by] => contractor
+)
+
+2025-08-25 12:53:20 - Data: Array
+(
+    [start_datetime] => 2025-08-25 10:53
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-27
+    [actual_finish_date] => 2025-08-28
+    [ops_section] => dsa
+    [purchasing_section] => dsa
+    [remarks] => dsa
+    [last_updated_by] => contractor
+)
+
+2025-08-25 12:53:20 - Data: Array
+(
+    [start_datetime] => 2025-08-25 10:53
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-08-27
+    [actual_finish_date] => 2025-08-28
+    [ops_section] => dsa
+    [purchasing_section] => dsa
+    [remarks] => dsa
+    [last_updated_by] => contractor
+)
+
+2025-09-03 15:16:32 - Username: admin, Password: admin
+2025-09-03 15:17:37 - Username: admin, Password: admin
+2025-09-03 15:29:42 - Username: admin, Password: admin
+2025-09-03 15:29:51 - Username: admin, Password: admin
+2025-09-03 15:44:41 - Username: admin, Password: admin
+2025-09-03 15:44:41 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 15:44:41 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-03 15:45:05 - Data: Array
+(
+    [start_datetime] => 2025-09-03 13:44
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-09-05
+    [actual_finish_date] => 2025-09-20
+    [ops_section] => dsa
+    [purchasing_section] => ads
+    [remarks] => dsada
+    [last_updated_by] => admin
+)
+
+2025-09-03 15:45:14 - Data: Array
+(
+    [start_datetime] => 2025-09-03 13:44
+    [plate] => ABCD-23
+    [problem] => dsa
+    [status] => Major
+    [allotted_days] => 2
+    [planned_finish_date] => 2025-09-05
+    [actual_finish_date] => 2025-09-20
+    [ops_section] => dsa
+    [purchasing_section] => ads
+    [remarks] => dsada
+    [last_updated_by] => admin
+)
+
+2025-09-03 16:10:15 - Username: admin, Password: admin
+2025-09-03 16:10:15 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 16:10:15 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-03 16:19:01 - Username: admin, Password: admin
+2025-09-03 16:19:01 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 16:19:01 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-03 16:30:08 - Username: admin, Password: admin
+2025-09-03 16:30:08 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 16:30:08 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-03 16:40:17 - Username: admin, Password: admin
+2025-09-03 16:40:17 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 16:40:17 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-03 17:01:36 - Username: admin, Password: admin
+2025-09-03 17:01:36 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-03 17:01:36 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-04 02:07:22 - Username: admin, Password: admin
+2025-09-04 02:07:22 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-04 02:07:22 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-04 02:11:47 - Username: admin, Password: admin
+2025-09-04 02:11:47 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-04 02:11:47 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-04 02:17:48 - Username: admin, Password: admin
+2025-09-04 02:17:48 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-04 02:17:48 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-04 02:21:12 - Username: admin, Password: admin
+2025-09-04 02:21:12 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-04 02:21:12 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-04 03:14:37 - Username: admin, Password: admin
+2025-09-04 03:14:37 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-04 03:14:37 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-05 02:19:22 - Username: admin, Password: admin
+2025-09-05 02:19:22 - Users in table: Array
+(
+    [0] => Array
+        (
+            [name] => admin
+        )
+
+)
+
+2025-09-05 02:19:22 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-05 02:34:36 - Username: user, Password: user
+2025-09-05 02:34:41 - Username: admin, Password: admin
+2025-09-05 02:34:44 - Username: admin, Password: admin
+2025-09-05 02:37:16 - Username: admin, Password: admin
+2025-09-05 02:37:32 - Username: admin, Password: admin
+2025-09-05 02:37:36 - Username: user, Password: user
+2025-09-05 02:59:05 - Username: admin, Password: admin
+2025-09-05 02:59:05 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-05 02:59:52 - Username: user, Password: user
+2025-09-05 02:59:52 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-05 03:00:00 - Username: mechanic, Password: mechanic
+2025-09-05 03:00:00 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-05 03:00:15 - Username: admin, Password: admin
+2025-09-05 03:00:15 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-05 03:00:48 - Username: user, Password: user
+2025-09-05 03:00:48 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-05 03:01:49 - Username: mechanic, Password: mechanic
+2025-09-05 03:01:49 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-05 03:03:30 - Username: user, Password: user
+2025-09-05 03:03:30 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-05 03:04:56 - Username: mechanic, Password: mechaic
+2025-09-05 03:04:56 - User found: No user found
+2025-09-05 03:05:00 - Username: mechanic, Password: mechanic
+2025-09-05 03:05:00 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-05 03:06:43 - Username: user, Password: user
+2025-09-05 03:06:43 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-05 03:06:49 - Username: admin, Password: admin
+2025-09-05 03:06:49 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-05 06:24:01 - Username: admin, Password: admin
+2025-09-05 06:24:01 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-09 05:02:27 - Username: admin, Password: admin
+2025-09-09 05:02:27 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-09 05:02:46 - Username: user, Password: user
+2025-09-09 05:02:46 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-09 05:03:46 - Username: mechanic, Password: mehanic
+2025-09-09 05:03:46 - User found: No user found
+2025-09-09 05:03:51 - Username: mechanic, Password: mechanic
+2025-09-09 05:03:51 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-09 05:04:03 - Username: admin, Password: admin
+2025-09-09 05:04:03 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-09 05:10:12 - Username: admin, Password: admin
+2025-09-09 05:10:12 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-09 06:24:32 - Username: admin, Password: admin
+2025-09-09 06:24:32 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-10 03:17:10 - Username: admin, Password: admin
+2025-09-10 03:17:10 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-10 03:19:18 - Username: user, Password: user
+2025-09-10 03:19:18 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-10 03:21:27 - Username: mechanic, Password: mechanic
+2025-09-10 03:21:27 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-10 03:26:29 - Username: admin, Password: admin
+2025-09-10 03:26:29 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-10 03:38:01 - Username: mechanic, Password: mechanic
+2025-09-10 03:38:01 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-10 03:38:33 - Username: user, Password: user
+2025-09-10 03:38:33 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-10 03:53:33 - Username: mechanic, Password: mechanic
+2025-09-10 03:53:33 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-10 03:55:46 - Username: admin, Password: admin
+2025-09-10 03:55:46 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-10 07:02:34 - Username: admin, Password: admin
+2025-09-10 07:02:34 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-10 09:25:39 - Username: admin, Password: admin
+2025-09-10 09:25:39 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-11 02:00:52 - Username: admin, Password: admin
+2025-09-11 02:00:52 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-11 10:31:29 - Username: admin, Password: admin
+2025-09-11 10:31:29 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-11 10:37:59 - Username: mechanic, Password: mechanic
+2025-09-11 10:37:59 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-11 10:38:55 - Username: user, Password: user
+2025-09-11 10:38:55 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-11 10:39:32 - Username: mechanic, Password: mechanic
+2025-09-11 10:39:32 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-11 10:39:44 - Username: admin, Password: admin
+2025-09-11 10:39:44 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-12 02:22:10 - Username: admin, Password: admin
+2025-09-12 02:22:10 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-12 09:57:29 - Username: admin, Password: admin
+2025-09-12 09:57:29 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-16 08:50:41 - Username: admin, Password: admin
+2025-09-16 08:50:41 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-16 09:18:53 - Username: mechanic, Password: mechanic
+2025-09-16 09:18:53 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-17 01:51:08 - Username: admin, Password: admin
+2025-09-17 01:51:08 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 01:55:52 - Username: admin, Password: admin
+2025-09-17 01:55:52 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 02:10:25 - Username: mechanic, Password: mechanic
+2025-09-17 02:10:25 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-17 02:11:09 - Username: user, Password: user
+2025-09-17 02:11:09 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-17 02:11:33 - Username: mechanic, Password: mechanic
+2025-09-17 02:11:33 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-17 02:12:01 - Username: admin, Password: admin
+2025-09-17 02:12:01 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 02:27:12 - Username: , Password: 
+2025-09-17 02:27:12 - User found: No user found
+2025-09-17 02:27:16 - Username: admin, Password: admin
+2025-09-17 02:27:16 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 02:27:59 - Username: mechanic, Password: mechanic
+2025-09-17 02:27:59 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-17 02:28:17 - Username: user, Password: user
+2025-09-17 02:28:17 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-17 09:06:30 - Username: admin, Password: admin
+2025-09-17 09:06:30 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 09:09:16 - Username: mechanic, Password: mechanic
+2025-09-17 09:09:16 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-17 09:09:58 - Username: user, Password: user
+2025-09-17 09:09:58 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-17 09:10:27 - Username: admin, Password: admin
+2025-09-17 09:10:27 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-17 10:54:22 - Username: admin, Password: admin
+2025-09-17 10:54:22 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-18 05:57:14 - Username: admin, Password: admin
+2025-09-18 05:57:14 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-18 09:45:01 - Username: admin, Password: admin
+2025-09-18 09:45:01 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-18 09:45:20 - Username: admin, Password: admin
+2025-09-18 09:45:20 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-26 08:52:15 - Username: admin, Password: admin
+2025-09-26 08:52:15 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-26 08:54:31 - Username: mechanic, Password: mechanic
+2025-09-26 08:54:31 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-09-26 08:54:47 - Username: user, Password: user
+2025-09-26 08:54:47 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-09-26 08:55:02 - Username: admin, Password: admin
+2025-09-26 08:55:02 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-29 04:06:47 - Username: admin, Password: admin
+2025-09-29 04:06:47 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-29 09:09:33 - Username: admin, Password: admin
+2025-09-29 09:09:33 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-09-29 09:25:03 - Username: mechanic, Password: mechanic
+2025-09-29 09:25:03 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-10-06 09:41:06 - Username: admin, Password: admin
+2025-10-06 09:41:06 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 01:51:57 - Username: mechanic, Password: mechanic
+2025-10-07 01:51:57 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-10-07 01:52:14 - Username: user, Password: user
+2025-10-07 01:52:14 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-10-07 01:52:29 - Username: admin, Password: admin
+2025-10-07 01:52:29 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 01:52:36 - Username: admin, Password: admi
+2025-10-07 01:52:36 - User found: No user found
+2025-10-07 01:52:40 - Username: admin, Password: admi
+2025-10-07 01:52:40 - User found: No user found
+2025-10-07 01:52:45 - Username: user, Password: userr
+2025-10-07 01:52:45 - User found: No user found
+2025-10-07 01:52:48 - Username: admin, Password: admin
+2025-10-07 01:52:48 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 01:53:02 - Username: aldrin fernandez, Password: admin
+2025-10-07 01:53:02 - User found: No user found
+2025-10-07 01:53:05 - Username: admin, Password: admin
+2025-10-07 01:53:05 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 01:56:35 - Username: admin, Password: admin
+2025-10-07 01:56:35 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 08:27:07 - Username: admin, Password: admin
+2025-10-07 08:27:07 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-07 08:30:48 - Username: , Password: 
+2025-10-07 08:30:48 - User found: No user found
+2025-10-07 08:30:52 - Username: admin, Password: admin
+2025-10-07 08:30:52 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-08 10:01:19 - Username: admin, Password: admin
+2025-10-08 10:01:19 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-08 10:02:30 - Username: admin, Password: admin
+2025-10-08 10:02:30 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-14 02:14:43 - Username: admin, Password: admin
+2025-10-14 02:14:43 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-14 02:46:07 - Username: admin, Password: admin
+2025-10-14 02:46:07 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-14 02:46:23 - Username: admin, Password: admin
+2025-10-14 02:46:23 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-14 07:41:41 - Username: admin, Password: admin
+2025-10-14 07:41:41 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-22 01:39:50 - Username: admin, Password: admin
+2025-10-22 01:39:50 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-23 01:40:36 - Username: admin, Password: admin
+2025-10-23 01:40:36 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-23 01:59:19 - Username: mechanic, Password: mechanic
+2025-10-23 01:59:19 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-10-24 01:51:12 - Username: admin, Password: admin
+2025-10-24 01:51:12 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-10-29 00:43:51 - Username: admin, Password: admin
+2025-10-29 00:43:51 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-05 09:30:18 - Username: user, Password: user
+2025-11-05 09:30:18 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-11-05 09:48:27 - Username: user, Password: user
+2025-11-05 09:48:27 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-11-05 09:48:32 - Username: mechanic, Password: mechanic
+2025-11-05 09:48:32 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-11-05 09:48:49 - Username: admin, Password: admin
+2025-11-05 09:48:49 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-11 08:30:13 - Username: admin, Password: admin
+2025-11-11 08:30:13 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-11 08:36:17 - Username: mechanic, Password: mechanic
+2025-11-11 08:36:17 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-11-11 08:36:26 - Username: user, Password: user
+2025-11-11 08:36:26 - User found: Array
+(
+    [id] => 2
+    [name] => user
+    [password] => user
+    [role] => User
+)
+
+2025-11-11 08:38:14 - Username: admin, Password: admin
+2025-11-11 08:38:14 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-11 08:38:36 - Username: user1, Password: user1
+2025-11-11 08:38:36 - User found: Array
+(
+    [id] => 4
+    [name] => user1
+    [password] => user1
+    [role] => User
+)
+
+2025-11-11 08:40:15 - Username: admin, Password: admin
+2025-11-11 08:40:15 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-11 08:40:38 - Username: user2, Password: user2
+2025-11-11 08:40:38 - User found: Array
+(
+    [id] => 5
+    [name] => user2
+    [password] => user2
+    [role] => User
+)
+
+2025-11-11 08:40:57 - Username: mechanic, Password: mechanic
+2025-11-11 08:40:57 - User found: Array
+(
+    [id] => 3
+    [name] => mechanic
+    [password] => mechanic
+    [role] => Mechanic
+)
+
+2025-11-11 08:41:06 - Username: admin, Password: admin
+2025-11-11 08:41:06 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-11 08:55:28 - Username: admin, Password: admin
+2025-11-11 08:55:28 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-17 02:07:30 - Username: admin, Password: admin
+2025-11-17 02:07:34 - Username: admin, Password: admin
+2025-11-17 02:07:56 - Username: admin, Password: admin
+2025-11-17 02:09:12 - Username: admin, Password: admin
+2025-11-17 02:09:27 - Username: admin, Password: admin
+2025-11-17 02:09:43 - Username: user, Password: user
+2025-11-17 02:13:42 - Username: admin, Password: admin
+2025-11-17 02:20:19 - Username: admin, Password: admin
+2025-11-17 02:20:19 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-17 02:32:36 - Username: admin, Password: admin
+2025-11-17 02:32:36 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2025-11-19 13:40:36 - Username: admin, Password: admin
+2025-11-19 13:40:36 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2026-01-02 10:07:08 - Username: admin, Password: admin
+2026-01-02 10:07:08 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
+2026-01-06 04:26:40 - Username: admin, Password: admin
+2026-01-06 04:26:40 - User found: Array
+(
+    [id] => 1
+    [name] => admin
+    [password] => admin
+    [role] => Admin
+)
+
